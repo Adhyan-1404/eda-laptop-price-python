@@ -1,8 +1,7 @@
 # EDA on Laptop Price Data
 
-_Analyzing laptop specifications and pricing to deliver clean, actionable insights and prepare for predictive modeling using Python and Jupyter Notebook._
-
 <a id="top"></a>
+_Analyzing laptop specifications and pricing to deliver clean, actionable insights and prepare for predictive modeling using Python and Jupyter Notebook._
 
 ---
 
