@@ -2,8 +2,6 @@
 
 _Analyzing laptop specifications and pricing to deliver clean, actionable insights and prepare for predictive modeling using Python and Jupyter Notebook._
 
-<a href="https://adhyan-1404.github.io/eda-laptop-price-python/laptop_eda.html">🌐 View Live EDA Report</a>
-
 <a id="top"></a>
 
 ---
@@ -116,7 +114,7 @@ Make sure to update the **file path** for `laptop_data.csv` in the notebook `lap
 You can run the notebook directly in Jupyter or use an online service like [Google Colab](https://colab.research.google.com) by uploading the notebook file.
 
 * Interactive Notebook : [Click to Open](./laptop_eda.ipynb)
-* Static HTML : [Click to Open](./laptop_eda.html)
+* Static HTML : <a href="https://adhyan-1404.github.io/eda-laptop-price-python/laptop_eda.html">Click to Open</a>
 
 ---
 
