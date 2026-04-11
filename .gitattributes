@@ -3,6 +3,3 @@
 *.ipynb linguist-language=Jupyter Notebook
 *.ipynb linguist-detectable=true
 
-# If you have HTML exports, hide them from stats
-*.html linguist-generated=true
-*.html linguist-documentation=false
