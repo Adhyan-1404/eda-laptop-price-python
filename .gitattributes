@@ -1,0 +1,4 @@
+# Force GitHub Linguist to correctly classify Jupyter notebooks
+
+*.ipynb linguist-language=Jupyter\ Notebook
+*.ipynb linguist-detectable=true
