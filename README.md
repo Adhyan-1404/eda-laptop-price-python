@@ -72,7 +72,7 @@ These steps were accomplished using a combination of regex-based feature extract
 <h2><a class="anchor" id="repository-files"></a>Repository Files</h2>
 
 - `laptop_eda.ipynb` – Jupyter Notebook with full code, visualizations, and workflow.
-- `laptop_eda.html` – Rendered HTML version of the notebook (non-editable).
+- `laptop_eda.html` – Rendered HTML version of the notebook (viewable in browser, static/non-editable).
 - `laptop_data.csv` – Raw laptop dataset sourced from Kaggle.
 - `laptop_cleaned.csv` – Preprocessed output dataset.
 - `README.md` – This project overview.
