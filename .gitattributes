@@ -1,8 +1,7 @@
-# Override language detection for Jupyter notebooks
+# Hide HTML exports from language stats
 
-*.html linguist-generated=true
-*.html linguist-documentation=false
+laptop_eda.html linguist-generated=true
 
+# Force Jupyter Notebook detection
 *.ipynb linguist-language=Jupyter Notebook
 *.ipynb linguist-detectable=true
-
