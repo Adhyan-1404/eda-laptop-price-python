@@ -1,7 +1,4 @@
-# Hide HTML exports from language stats
+# Hiding HTML tag
 
-laptop_eda.html linguist-generated=true
-
-# Force Jupyter Notebook detection
-*.ipynb linguist-language=Jupyter Notebook
-*.ipynb linguist-detectable=true
+*.html linguist-generated=true
+*.html linguist-documentation=false
