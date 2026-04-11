@@ -1,4 +1,8 @@
 # Override language detection for Jupyter notebooks
 
-*.ipynb linguist-language=Jupyter\ Notebook
+*.html linguist-generated=true
+*.html linguist-documentation=false
+
+*.ipynb linguist-language=Jupyter Notebook
 *.ipynb linguist-detectable=true
+
