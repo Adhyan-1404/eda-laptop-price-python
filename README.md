@@ -1,6 +1,12 @@
 # EDA on Laptop Price Data
 
 _Analyzing laptop specifications and pricing to deliver clean, actionable insights and prepare for predictive modeling using Python and Jupyter Notebook._
+
+<a href="https://adhyan-1404.github.io/eda-laptop-price-python/laptop_eda.html" 
+   style="display: inline-block; padding: 12px 24px; background: #238636; color: white; text-decoration: none; border-radius: 6px; font-weight: 600; margin: 10px 0;">
+   🌐 View Live EDA Report
+</a>
+
 <a id="top"></a>
 
 ---
